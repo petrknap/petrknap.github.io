@@ -1,13 +1,12 @@
 ---
 layout: web
 lang: en
-title: Ing. Petr Knap - IT Consultant, SW Developer, Dev-Ops Engineer, HW Fan
+title: Ing. Petr Knap - Backend Developer, DevOps Engineer, HW & Local AI Enthusiast
 description: >
-  IT Consultant,
-  Software Developer,
-  Dev-Ops Engineer,
-  Hardware Fan,
-  Graduated man and
+  Backend & Software Developer,
+  DevOps Engineer,
+  Hardware & Local AI Enthusiast,
+  IT Consultant and
   Semi-passive Conservationist
 cta:
   icon: linkedin-square
@@ -18,66 +17,30 @@ sections:
     content: |+
       ## What can I do for you?
     carousel:
-      - icon: cubes
-        content: |+
-          Build **Kubernetes cluster** for your online application
-      - icon: cube
-        content: |+
-          Create and manage web, backup or other **application server**
-      - icon: refresh
-        content: |+
-          Migrate your application to **new technology**
-      - icon: forward
-        content: |+
-          **Paralelize your application** via multithreading and queues
-      - icon: paper-plane
-        content: |+
-          Implement **e-mail sending and analytics** via Mailgun
-      - icon: users
-        content: |+
-          Organize **training, course and workshop** for your team
-      - icon: shield
-        content: |+
-          Check **security policies** in your project or company
-      - icon: hdd-o
-        content: |+
-          **Backup data** from your storage to off-site destination
-      - icon: heartbeat
-        content: |+
-          Set up **status monitoring** of your services
-      - icon: bar-chart
-        content: |+
-          **Process and analyze** your application and system logs
       - icon: cogs
         content: |+
           Design and implement **your software idea**
-      - icon: eye
+      - icon: refresh
         content: |+
-          Make **code review** and show you how to improve yourself
-      - icon: book
+          **Migrate**, **parallelize** and **improve** existing applications
+      - icon: code
         content: |+
-          Teach you some **advanced techniques** of programming
-      - icon: plus
+          Lead **code reviews**, **mentoring** and **hands-on training**
+      - icon: microchip
         content: |+
-          **Improve** your existing application
+          Deploy and tune **local AI** on your hardware
+      - icon: cubes
+        content: |+
+          Build and operate **K8s clusters** and **application infrastructure**
+      - icon: hdd-o
+        content: |+
+          Configure **RAID**, **off-site backups** and **data archiving**
+      - icon: tachometer
+        content: |+
+          Set up **service monitoring** and **log analysis**
       - icon: desktop
         content: |+
-          **Select and assemble** your new hardware
-      - icon: plug
-        content: |+
-          Select and start up your **uninterruptible power supply** (UPS)
-      - icon: database
-        content: |+
-          Compose and **set up your RAID** storage
-      - icon: compress
-        content: |+
-          **Compact** your archived data
-      - icon: laptop
-        content: |+
-          Teach you **how to use** your new software and hardware
-      - icon: bookmark
-        content: |+
-          Do more for you, read below
+          **Select and assemble** new hardware
   -
     icon: none
     content: ''
@@ -88,15 +51,15 @@ sections:
         content: |+
           ### Software
 
-          * Design, implementation and administration of **sophisticated software** systems
-          * Regular **code-reviews and consultations** for teams with a lack of senior members
-          * Administration of **micro-service docker** servers not only in **Kubernetes clusters**
+          * Design, implementation and administration of **custom software** systems
+          * Containerization and deployment automation using **Docker**
+          * Regular **code reviews and consultations** for teams lacking senior engineers
       -
-        icon: microchip
+        icon: server
         content: |+
           ### Hardware
-          
-          * Design, implementation and administration of **Kubernetes clusters** and x86/ARM **servers**/computers
+
+          * Design and administration of **Kubernetes clusters**, **x86/ARM servers** and **local AI systems**
           * Providing **Off-site Backup Service**
           * **Technical support** for your current hardware
       -
@@ -104,11 +67,9 @@ sections:
         content: |+
           ### Consultations
 
-           * Trainings, **courses and workshops**
-           * Regular and one-time **consultations** about software development and hardware choosing
-           * **Reducing cost** of long-term development and maintenance of software and hardware
-           * **Security status** reviews and improvements
-           * **Help** with third-party software
+          * Trainings, **courses and workshops**
+          * Regular and one-time **consultations** on software development, local AI deployment and hardware selection
+          * **Cost optimization** for long-term software and hardware maintenance
   -
     icon: user
     content: |+
@@ -128,28 +89,29 @@ sections:
         content: |+
           ### Software Developer
 
-          Skilled **backend** developer which is capable to help with frontend.
+          Skilled **backend** developer able to help with frontend.
           Open-source maker with **public** [account on GitHub](https://github.com/petrknap).
           Someone who offers his **knowledge** to you.
       -
         icon: terminal
         content: |+
-          ### Dev-Ops Engineer
+          ### DevOps Engineer
 
           Builder of **clusters and servers** based on [Kubernetes](https://kubernetes.io/), [Docker](https://www.docker.com/) and [Ansible](https://www.ansible.com/).
           **Linux and Windows** administrator, scripter and user.
       -
         icon: server
         content: |+
-          ### Hardware Fan
+          ### Hardware Enthusiast
 
           Administrator of multiple [Raspberry Pi](https://www.raspberrypi.org/) and virtual **servers**.
-          Creater of **PC** designed for **work, gaming and mining**.
-          Maker of **secure WiFi Mesh** and **private N2N** and OpenVPN networks.
+          Creator of **PC** designed for **work, gaming and local AI**.
+          Maker of **secure WiFi Mesh** and **private tunneled networks**.
+          Also experienced in **PLC** programming and industrial automation.
       -
         icon: graduation-cap
         content: |+
-          ### Graduated man
+          ### Academic
 
           in **Information Technology** (Ing.) from [FEI](https://fei.upce.cz/) [UPce](https://www.upce.cz/)<br>
           in Information and **Control Technologies** (Bc.) from [FAI](https://fai.utb.cz/) [UTB](https://www.utb.cz/)<br>
